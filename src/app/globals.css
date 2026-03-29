@@ -1,0 +1,67 @@
+/* /* ============================= */
+/* GOOGLE FONT */
+/* ============================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ============================= */
+/* TAILWIND */
+/* ============================= */
+@import "tailwindcss";
+
+/* ============================= */
+/* ROOT VARIABLES */
+/* ============================= */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Law Firm Premium Gold (Optional) */
+  --primary: #C9A24D;
+}
+
+/* ============================= */
+/* GLOBAL STYLES */
+/* ============================= */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Poppins', sans-serif;
+
+  /* IMPORTANT: Prevent content under fixed navbar */
+  padding-top: 75px;
+}
+
+body{
+overflow: auto !important;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: auto !important;
+  top: 100px !important;
+}
+
+/* Selection color */
+::selection {
+  background: var(--primary);
+  color: #000;
+} 
+
+/* Custom Scrollbar */
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #111;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #C9A24D;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #b8963e;
+}
