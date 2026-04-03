@@ -4991,12 +4991,12 @@ By clicking “Accept & Continue”, you confirm that you have read and understo
 
       <div className="flex items-center gap-2 mb-4">
         
-      <input
+     <input
   type="checkbox"
   id="accept"
   checked={isChecked}
   onChange={(e) => setIsChecked(e.target.checked)}
-  
+  style={{ accentColor: "#C9A24D" }}
 />
         <label htmlFor="accept" className="text-sm">
           I have read and understood the disclaimer.
@@ -5048,7 +5048,7 @@ By clicking “Accept & Continue”, you confirm that you have read and understo
           value={formData.name}
           onChange={handleChange}
           required
-          className="w-full px-4 py-3 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
+          className="w-full px-3 py-2 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
         />
 
         <input
@@ -5058,7 +5058,7 @@ By clicking “Accept & Continue”, you confirm that you have read and understo
           value={formData.email}
           onChange={handleChange}
           required
-          className="w-full px-4 py-3 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
+          className="w-full px-3 py-2 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
         />
 
         <input
@@ -5068,7 +5068,7 @@ By clicking “Accept & Continue”, you confirm that you have read and understo
           value={formData.phone}
           onChange={handleChange}
           required
-          className="w-full px-4 py-3 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
+          className="w-full px-3 py-2 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
         />
 
         <input
@@ -5077,7 +5077,7 @@ By clicking “Accept & Continue”, you confirm that you have read and understo
           placeholder="City"
           value={formData.city}
           onChange={handleChange}
-          className="w-full px-4 py-3 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
+          className="w-full px-3 py-2 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
         />
 
         <textarea
@@ -5087,7 +5087,7 @@ By clicking “Accept & Continue”, you confirm that you have read and understo
           value={formData.legalConcern}
           onChange={handleChange}
           required
-          className="w-full px-4 py-3 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
+          className="w-full px-3 py-2 bg-black border border-gray-700 rounded-md text-white focus:border-[#C9A24D] outline-none"
         />
 
          {/* Services Dropdown */}
@@ -5099,7 +5099,7 @@ By clicking “Accept & Continue”, you confirm that you have read and understo
     required
     value={formData.service}
     onChange={handleChange}
-  className="w-full bg-[#0A0A0A] border border-gray-800 px-4 py-3 rounded-md text-sm text-gray-300 focus:border-[#C9A24D] outline-none transition"
+  className="w-full bg-[#0A0A0A] border border-gray-800 px-3 py-2 rounded-md text-sm text-gray-300 focus:border-[#C9A24D] outline-none transition"
 >
     <option value="" className="text-gray-300 text-sm">
       Select a service

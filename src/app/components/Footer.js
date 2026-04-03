@@ -1975,9 +1975,16 @@ const handleSubmit = async (e) => {
       <div className="border-t border-[#1a1a1a]">
         <div className={`${container} py-6 flex flex-col items-center justify-center gap-4 text-center`}>
           <p className="text-gray-400 text-sm text-center md:text-left break-words">
-            © 2026 S Jain &amp; Attorneys | Law Firm in Bangalore | All Rights Reserved
-          </p>
-
+  © 2026 S Jain &amp; Attorneys | Law Firm in Bangalore | All Rights Reserved | Designed & Developed by{" "}
+  <a 
+    href="https://www.nakshatranamahacreations.com/" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    className="text-[#C9A24D] hover:underline"
+  >
+    Nakshatra Namaha Creations
+  </a>
+</p>
           {/* <div className="flex flex-wrap gap-6 text-sm justify-center">
             {legalLinks.map((link, i) => (
               <Link key={i} href={link.href} className="text-gray-400 hover:text-[#C9A24D] transition break-words">

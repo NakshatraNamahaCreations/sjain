@@ -681,7 +681,7 @@
 "use client";
 
 import { useState } from "react";
-import { FaChevronDown, FaChevronUp } from "react-icons/fa";
+import { FaChevronDown, FaChevronUp, FaMinus, FaPlus } from "react-icons/fa";
 import Link from "next/link";
 
 export default function FAQsSection() {
@@ -802,8 +802,8 @@ export default function FAQsSection() {
                 <span>{faq.question}</span>
 
                 {activeIndex === index
-                  ? <FaChevronUp className="text-[#C9A24D]" />
-                  : <FaChevronDown className="text-[#C9A24D]" />
+                  ? <FaMinus className="text-[#C9A24D]" />
+                  : <FaPlus className="text-[#C9A24D]" />
                 }
 
               </button>

@@ -1755,7 +1755,7 @@ export default function PropertyRealEstateLawPage() {
 
         {/* ================= FAQ ================= */}
 
-        <section className="bg-white py-20">
+        <section className="bg-white py-2 sm:py-5 md:py-20">
 
           <div className="max-w-4xl mx-auto px-6">
 

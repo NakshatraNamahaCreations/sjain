@@ -1364,8 +1364,8 @@ export default function LegalAdvisorPage() {
           </motion.div>
 
           {/* Hero image */}
-          <motion.div
-            variants={scaleIn} initial="hidden" animate="show"
+          <div
+            
             className="relative z-10 max-w-6xl mx-auto px-6 pb-16"
           >
             <div className="rounded-xl overflow-hidden border border-[#C9A24D]/30 shadow-2xl">
@@ -1377,7 +1377,7 @@ export default function LegalAdvisorPage() {
                 priority
               />
             </div>
-          </motion.div>
+          </div>
 
           {/* scroll indicator */}
           {/* <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.8 }}

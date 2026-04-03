@@ -5023,7 +5023,7 @@ export default function LeadingLawFirmPage() {
 
 
           <motion.div variants={staggerContainer} initial="hidden" whileInView="show" viewport={{ once: true }}
-            className="space-y-6 text-gray-600 text-lg leading-[1.6]"
+            className="space-y-6 text-gray-600 text-base sm:text-base md:text-lg leading-[1.6]"
           >
             {[
               "S Jain Attorneys is a well-established law firm in Bangalore known for providing reliable legal guidance and strong representation across a wide range of legal matters. Our firm works closely with individuals, businesses, startups, multinational companies, and Non-Resident Indians (NRIs) who require professional legal support in India.",

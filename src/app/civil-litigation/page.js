@@ -3219,12 +3219,12 @@ export default function CivilLawyerBangalore() {
               variants={fadeUp}
               className="flex flex-col sm:flex-row justify-center gap-4"
             >
-              {/* <Link
+              <Link
                 href="/contact-us"
                 className="bg-[#C9A24D] text-black px-8 py-4 rounded-lg font-semibold hover:scale-105 transition text-center"
               >
                 Book Confidential Consultation
-              </Link> */}
+              </Link>
 
               <a
                 href="tel:+917019504495"
@@ -3367,15 +3367,17 @@ export default function CivilLawyerBangalore() {
       </button>
 
       {openFAQ === i && (
-        <motion.div
-          initial={{ height: 0, opacity: 0 }}
-          animate={{ height: "auto", opacity: 1 }}
-          transition={{ duration: 0.3 }}
-          className="px-6 pb-6 text-gray-700 border-t border-[#C9A24D]/40 pt-4"
-        >
-          {faq.a}
-        </motion.div>
-      )}
+  <motion.div
+    initial={{ opacity: 0, scaleY: 0 }}
+    animate={{ opacity: 1, scaleY: 1 }}
+    exit={{ opacity: 0, scaleY: 0 }}
+    transition={{ duration: 0.25, ease: "easeOut" }}
+    style={{ originY: 0 }}
+    className="px-6 pb-6 text-gray-700 border-t border-[#C9A24D]/40 pt-4"
+  >
+    {faq.a}
+  </motion.div>
+)}
 
     </div>
   ))}

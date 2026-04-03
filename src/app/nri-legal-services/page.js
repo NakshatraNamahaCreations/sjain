@@ -1485,12 +1485,12 @@ export default function NRILawyerPage() {
                 Request Call Back
               </Link>
 
-              <Link
+              {/* <Link
                 href="/contact-us"
                 className="border border-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-black transition"
               >
                 Book Consultation
-              </Link>
+              </Link> */}
 
             </div>
 
